@@ -42,7 +42,8 @@ editorial content.
 ## Open source
 
 - [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): security hardening, server infrastructure and core reliability contributions
-- [hestiacp-useful-tools](https://github.com/josuetrindade/hestiacp-useful-tools): hardening, security auditing and backup tools for HestiaCP
+- [hestiacp-mcp](https://github.com/webxtekstudio/hestiacp-mcp): fail-closed TypeScript MCP server for HestiaCP and Linux host administration
+- [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): hardening, 70-check security auditing and backup automation toolkit for HestiaCP
 
 ## Contact
 
