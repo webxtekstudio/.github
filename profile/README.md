@@ -34,7 +34,7 @@ Managed hosting, monitoring, encrypted off-site backups, and dedicated Care SLAs
 ## Open source
 
 - [HestiaCP](https://github.com/hestiacp/hestiacp/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): security hardening, server infrastructure, and core reliability contributions
-- [CapRover](https://github.com/caprover/caprover/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): container deployment reliability, authentication hardening, and Certbot automation contributions
+- [CapRover](https://github.com/caprover/caprover/pulls?q=is%3Apr+is%3Amerged+author%3Ajosuetrindade): self-hosted PaaS security, automation, and reliability contributions
 - [hestiacp-mcp](https://github.com/webxtekstudio/hestiacp-mcp): fail-closed TypeScript MCP server for HestiaCP and Linux host administration
 - [hestiacp-toolkit](https://github.com/webxtekstudio/hestiacp-toolkit): hardening, 70-check security auditing, and backup automation toolkit for HestiaCP
 
